@@ -1,0 +1,7 @@
+{
+  "$schema": "https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/main/src/sys/plugin-schema.json",
+  "name": "steam_image_modal_fix_overlay",
+  "common_name": "Steam Image Modal Fix Overlay",
+  "description": "Fixes broken Steam Community image modal in client and overlay.",
+  "backendType": "lua"
+}
